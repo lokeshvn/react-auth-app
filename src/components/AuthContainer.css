@@ -1,0 +1,91 @@
+/* Container styling */
+.auth-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+/* Form layout */
+.form-content {
+  margin-bottom: 20px;
+}
+
+/* Toggle button styling */
+.toggle-button {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.toggle-button:hover {
+  color: #0056b3;
+}
+
+/* Form input styling */
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* These match the classNames used in Login.js and Signup.js */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin: 0;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.error-text {
+  color: #ff4d4f;
+  font-size: 12px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-group button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+button {
+  min-width: 120px; /* Prevents button jitter */
+}
